@@ -1,4 +1,12 @@
-<!--
-  订单主表 Mapper XML。
-  这里后续需要完成订单查询、状态更新等自定义 SQL。
--->
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.takeaway.order.mapper.OrderMapper">
+
+  <!--
+    订单主表 Mapper XML。
+    这里后续需要完成订单查询、状态更新等自定义 SQL。
+  -->
+
+</mapper>
