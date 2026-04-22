@@ -17,4 +17,4 @@ spring:
 
 takeaway:
   cart:
-    key-prefix: takeaway:cart:user:
+    key-prefix: "takeaway:cart:user:"

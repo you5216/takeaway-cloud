@@ -1,10 +1,30 @@
 package com.takeaway.api.dto;
 
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.io.Serializable;
+import java.math.BigDecimal;
+
 /**
  * 购物车项传输对象。
- * 这里后续需要完成：
- * 1. 封装菜品 id、数量、单价、小计等字段。
- * 2. 供订单服务结算时获取购物车选中项。
+ * 供购物车服务对外返回和订单服务结算时跨服务读取使用。
  */
-public class CartItemDTO {
+@Data
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
+public class CartItemDTO implements Serializable {
+
+    private static final long serialVersionUID = 1L;
+
+    private Long productId;
+    private String productName;
+    private String imageUrl;
+    private BigDecimal price;
+    private Integer quantity;
+    private BigDecimal amount;
+    private Boolean selected;
 }
